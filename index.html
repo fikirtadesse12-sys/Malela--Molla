@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <a href="#home" class="nav__logo">MyPortfolio</a>
+        <button class="nav__toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav__menu">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero section">
+        <div class="container hero__content">
+          <div class="hero__text">
+            <p class="hero__eyebrow">Hello, I'm</p>
+            <h1 class="hero__title">malela</h1>
+            <h2 class="hero__subtitle">Front-End Developer</h2>
+            <p class="hero__description">
+              I craft clean, beautiful and responsive web experiences, focusing
+              on performance, accessibility and great user experience.
+            </p>
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary">View Projects</a>
+              <a href="#contact" class="btn btn--ghost">Contact Me</a>
+            </div>
+            <div class="hero__socials">
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+          </div>
+          <div class="hero__image-wrapper">
+            <div class="hero__image-placeholder">
+              <span>Photo</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section section--alt">
+        <div class="container about__content">
+          <div>
+            <h2 class="section__title">About Me</h2>
+            <p class="section__description">
+              I'm a developer passionate about building intuitive and delightful
+              digital products. I enjoy turning complex problems into simple,
+              beautiful and intuitive designs.
+            </p>
+            <p class="section__description">
+              When I'm not coding, you can find me learning new technologies,
+              reading about design, or working on side projects.
+            </p>
+          </div>
+          <ul class="about__highlights">
+            <li>✨ 6 months  of experience building web interfaces.</li>
+            <li>🚀 Focus on performance and clean code.</li>
+            <li>🤝 Strong collaborator and learner.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section__title">Projects</h2>
+          <p class="section__description">
+            A selection of projects that showcase my skills and experience.
+          </p>
+          <div class="grid projects__grid">
+            <article class="card project">
+              <div class="card__body">
+                <h3 class="card__title">Project One</h3>
+                <p class="card__text">
+                  A responsive landing page built with modern HTML, CSS and
+                  JavaScript, optimized for performance and accessibility.
+                </p>
+                <ul class="tag-list">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+              </div>
+              <div class="card__footer">
+                <a href="#" class="card__link">Live Demo</a>
+                <a href="#" class="card__link">GitHub</a>
+              </div>
+            </article>
+
+            <article class="card project">
+              <div class="card__body">
+                <h3 class="card__title">Project Two</h3>
+                <p class="card__text">
+                  A dashboard interface featuring data visualization and
+                  responsive layout, designed for both desktop and mobile.
+                </p>
+                <ul class="tag-list">
+                  <li>React</li>
+                  <li>Chart.js</li>
+                  <li>REST API</li>
+                </ul>
+              </div>
+              <div class="card__footer">
+                <a href="#" class="card__link">Live Demo</a>
+                <a href="#" class="card__link">GitHub</a>
+              </div>
+            </article>
+
+            <article class="card project">
+              <div class="card__body">
+                <h3 class="card__title">Project Three</h3>
+                <p class="card__text">
+                  A personal blog with a custom theme, featuring dark mode and
+                  SEO-friendly structure.
+                </p>
+                <ul class="tag-list">
+                  <li>Next.js</li>
+                  <li>Styled Components</li>
+                  <li>MDX</li>
+                </ul>
+              </div>
+              <div class="card__footer">
+                <a href="#" class="card__link">Live Demo</a>
+                <a href="#" class="card__link">GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section section--alt">
+        <div class="container">
+          <h2 class="section__title">Skills</h2>
+          <p class="section__description">
+            Technologies and tools I work with regularly.
+          </p>
+          <div class="grid skills__grid">
+            <div class="card">
+              <h3 class="card__title">Front‑End</h3>
+              <ul class="list">
+                <li>HTML5, CSS3, JavaScript (ES6+)</li>
+                <li>Responsive Design, Flexbox, Grid</li>
+                <li>React, SPA fundamentals</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3 class="card__title">Back‑End</h3>
+              <ul class="list">
+                <li>Node.js, Express basics</li>
+                <li>RESTful APIs</li>
+                <li>Authentication & authorization</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3 class="card__title">Tools & Others</h3>
+              <ul class="list">
+                <li>Git & GitHub</li>
+                <li>Figma, UI prototyping</li>
+                <li>Performance & accessibility</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container contact__content">
+          <div>
+            <h2 class="section__title">Contact</h2>
+            <p class="section__description">
+              Have a project in mind or just want to say hi? Reach out and let's
+              talk.
+            </p>
+            <ul class="contact__details">
+              <li><strong>Email:</strong> youremail@example.com</li>
+              <li><strong>Location:</strong> Your City, Country</li>
+            </ul>
+          </div>
+          <form class="form" autocomplete="off">
+            <div class="form__group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+            <p class="form__status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
